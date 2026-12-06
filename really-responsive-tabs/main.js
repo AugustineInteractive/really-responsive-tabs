@@ -15,7 +15,7 @@
 "use strict";
 
 const VERSION = "1.0.0";
-const HOMEPAGE = "https://github.com/WyldVeil/really-responsive-tabs";
+const HOMEPAGE = "https://github.com/AugustineInteractive/really-responsive-tabs";
 const CHROME = "chrome://really-responsive-tabs/content/";
 
 const BRANCH = "reallyResponsiveTabs.";

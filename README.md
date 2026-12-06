@@ -73,7 +73,7 @@ preferences.
 **Linux and macOS**
 
 ```
-git clone https://github.com/WyldVeil/really-responsive-tabs
+git clone https://github.com/AugustineInteractive/really-responsive-tabs
 cd really-responsive-tabs
 ./install.sh            # finds the browser, or pass the directory: ./install.sh /opt/waterfox
 ```
@@ -81,7 +81,7 @@ cd really-responsive-tabs
 **Windows** (elevated PowerShell)
 
 ```
-git clone https://github.com/WyldVeil/really-responsive-tabs
+git clone https://github.com/AugustineInteractive/really-responsive-tabs
 cd really-responsive-tabs
 .\install.ps1           # or: .\install.ps1 "C:\Program Files\Mozilla Firefox"
 ```
@@ -162,7 +162,7 @@ use it, say so on Mozilla Connect, that is where the Firefox UX team looks.
 
 ## Licence
 
-Copyright 2026 WyldVeil (https://github.com/WyldVeil/really-responsive-tabs).
+Copyright 2026 Augustine Interactive (https://github.com/AugustineInteractive/really-responsive-tabs).
 
 Really Responsive Tabs is free for **non-commercial** use under the
 [PolyForm Noncommercial License 1.0.0](LICENSE): personal use, study, hobby
